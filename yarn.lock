@@ -208,14 +208,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@iconify/svelte@npm:^3.1.0":
-  version: 3.1.0
-  resolution: "@iconify/svelte@npm:3.1.0"
+"@iconify/svelte@npm:^5.0.0":
+  version: 5.2.5
+  resolution: "@iconify/svelte@npm:5.2.5"
   dependencies:
     "@iconify/types": ^2.0.0
   peerDependencies:
-    svelte: ">=3"
-  checksum: b1b3ebb748cd0a25403910a61ba9dd6a12b160902b99c1d3b4e3828f27f3b46815cd237e73956d551c757b825ae4d7e9333656fc5233134c1b4fc37b24395b5e
+    svelte: ">5.0.0"
+  checksum: b13b604728f8a4f1d2c641ff59d1b699df349de583fdb264984895ae6703a0fdcecc1f9dd9ffc30773a15f3fedb0d091d5dbaefba096982b6d9b08639195b8db
   languageName: node
   linkType: hard
 
@@ -548,7 +548,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@uvvu/web@workspace:."
   dependencies:
-    "@iconify/svelte": ^3.1.0
+    "@iconify/svelte": ^5.0.0
     "@sveltejs/adapter-auto": ^2.0.0
     "@sveltejs/kit": ^1.8.3
     "@tailwindcss/typography": ^0.5.9
